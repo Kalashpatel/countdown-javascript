@@ -1,0 +1,68 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #9cbbf9;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  font-family: "Literata", serif;
+  font-optical-sizing: auto;
+}
+.app-container {
+  padding: 20px;
+  max-width: 700px;
+  margin: auto;
+}
+.app-container h1{
+  margin-bottom: 30px;
+  color: #b36500;
+  font-size: 40px;
+  text-decoration: underline;
+}
+.countdown, .quotes {
+  background: #fcd5ab;
+  margin: 30px 0;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 10px rgb(85, 93, 244);
+}
+#timer {
+  font-size: 24px;
+  margin: 10px 0;
+}
+button {
+  margin: 5px;
+  padding: 8px 14px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  background: #58a7fb;
+  color: white;
+}
+button:hover {
+  background: #0056b3;
+}
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 999;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+}
+.modal-content {
+  background: #fff;
+  margin: 15% auto;
+  padding: 20px;
+  width: 60%;
+  border-radius: 10px;
+  text-align: center;
+}
+.close {
+  float: right;
+  font-size: 24px;
+  cursor: pointer;
+}
+.quotes p{
+  font-size: 25px;
+}
